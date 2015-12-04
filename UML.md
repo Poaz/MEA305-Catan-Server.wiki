@@ -1,1 +1,1 @@
-UML
+A class diagram is in the root of the repository. it is named Diagram.png 
